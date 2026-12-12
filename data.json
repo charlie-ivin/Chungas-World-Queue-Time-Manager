@@ -19,8 +19,8 @@
     {
       "id": "tmp-4",
       "name": "Nether Sky",
-      "x": 24.3,
-      "y": 40.4,
+      "x": 22.5,
+      "y": 41,
       "queue": 25,
       "status": "engineering"
     },
@@ -72,8 +72,8 @@
     {
       "id": "ride-3",
       "name": "Money Times",
-      "x": 16.7,
-      "y": 40.2,
+      "x": 12.7,
+      "y": 46.7,
       "queue": 10,
       "status": "engineering"
     },
@@ -282,7 +282,7 @@
       "name": "Pit Stop Kitchen",
       "x": 30,
       "y": 37.2,
-      "queue": 0,
+      "queue": "na",
       "status": "open"
     }
   ]
