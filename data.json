@@ -80,8 +80,8 @@
     {
       "id": "tmp-7",
       "name": "Old Town Road",
-      "x": 58.8,
-      "y": 61.6,
+      "x": 59.5,
+      "y": 63.6,
       "queue": 15,
       "status": "engineering"
     },
@@ -122,8 +122,8 @@
     {
       "id": "ride-6",
       "name": "Event Hall",
-      "x": 84.3,
-      "y": 52.9,
+      "x": 82.8,
+      "y": 52.6,
       "queue": "na",
       "status": "closed",
       "customHours": {
@@ -177,8 +177,8 @@
     {
       "id": "ride-mtyonthy-8gwku",
       "name": "Jumanji Seating",
-      "x": 76.6,
-      "y": 52,
+      "x": 73.6,
+      "y": 52.2,
       "queue": "na",
       "status": "open"
     },
@@ -227,8 +227,8 @@
     {
       "id": "ride-mu050h3v-0yll8",
       "name": "No Way Out",
-      "x": 69,
-      "y": 65.8,
+      "x": 69.5,
+      "y": 63.9,
       "queue": "na",
       "status": "closed",
       "customHours": {
@@ -264,16 +264,16 @@
     {
       "id": "ride-mw8kog84-m7bve",
       "name": "AC Fish & Chips",
-      "x": 35.8,
-      "y": 35.8,
+      "x": 35.4,
+      "y": 35.7,
       "queue": "na",
       "status": "open"
     },
     {
       "id": "ride-mw8l68tp-v3z93",
       "name": "Old Town Plaza",
-      "x": 57.1,
-      "y": 52.2,
+      "x": 57.5,
+      "y": 51,
       "queue": "na",
       "status": "open"
     },
