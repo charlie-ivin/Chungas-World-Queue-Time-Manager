@@ -80,8 +80,8 @@
     {
       "id": "tmp-7",
       "name": "Old Town Road",
-      "x": 59.5,
-      "y": 63.6,
+      "x": 58.9,
+      "y": 64.3,
       "queue": 15,
       "status": "engineering"
     },
@@ -280,8 +280,8 @@
     {
       "id": "ride-mxkxqtjn-tz3bb",
       "name": "Pit Stop Kitchen",
-      "x": 28.2,
-      "y": 49.5,
+      "x": 28.4,
+      "y": 54.3,
       "queue": "na",
       "status": "open"
     }
