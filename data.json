@@ -8,7 +8,7 @@
       "enabled": true,
       "useParkHours": false,
       "open": "01:00",
-      "close": "22:00"
+      "close": "23:00"
     },
     "seasonalClosure": {
       "enabled": false,
