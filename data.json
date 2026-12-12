@@ -82,8 +82,8 @@
       "name": "Old Town Road",
       "x": 58.9,
       "y": 64.3,
-      "queue": 15,
-      "status": "engineering"
+      "queue": 0,
+      "status": "open"
     },
     {
       "id": "ride-4",
