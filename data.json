@@ -276,6 +276,14 @@
       "y": 52.2,
       "queue": "na",
       "status": "open"
+    },
+    {
+      "id": "ride-mxkxqtjn-tz3bb",
+      "name": "Pit Stop Kitchen",
+      "x": 30,
+      "y": 37.2,
+      "queue": 0,
+      "status": "open"
     }
   ]
 }
