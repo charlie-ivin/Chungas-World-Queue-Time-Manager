@@ -248,8 +248,8 @@
     {
       "id": "ride-mw8fghpj-dp1ym",
       "name": "Amity Cove Plaza",
-      "x": 36.1,
-      "y": 47.6,
+      "x": 39.7,
+      "y": 47.8,
       "queue": "na",
       "status": "open"
     },
@@ -280,8 +280,8 @@
     {
       "id": "ride-mxkxqtjn-tz3bb",
       "name": "Pit Stop Kitchen",
-      "x": 30,
-      "y": 37.2,
+      "x": 28.2,
+      "y": 49.5,
       "queue": "na",
       "status": "open"
     }
